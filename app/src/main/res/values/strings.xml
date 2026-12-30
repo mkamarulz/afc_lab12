@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">PY AFC Capstone</string>
+    <string name="demo_fare_banner">Demo fare, not official · RM1.20 + RM0.15/station (cap RM6.00)</string>
+    <string name="demo_mock_notice">Teaching demo · Mock data only · No real bank cards</string>
+    <string name="nav_passenger">Passenger</string>
+    <string name="nav_gate">Gate</string>
+    <string name="nav_operator">Operator</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_open_gate">Gate status open</string>
+    <string name="cd_closed_gate">Gate status closed</string>
+    <string name="cd_tap_card">Simulate card tap</string>
+    <string name="cd_sync_queue">Synchronise offline queue</string>
+    <string name="cd_add_credential">Register card or token</string>
+    <string name="cd_top_up">Top up stored value card</string>
+    <string name="cd_settle_account">Settle unpaid account</string>
+    <string name="cd_nfc_ready">NFC reader abstraction ready</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PY AFC Capstone",
+  "description": "Teaching demo of an integrated automatic fare collection system with open payment for the 36 operating stations of the MRT Putrajaya Line (demo fare, mock data only).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
